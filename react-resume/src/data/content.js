@@ -7,7 +7,7 @@ export const content = {
     hero: {
       name: "Hamed Kazemi",
       typing: ["Full-Stack Developer", "Mobile Developer", "Game Developer", "Maker"],
-      description: "If it runs on code, I build it. Phone apps, websites, games, AI and embedded hardware, from first idea to launch.",
+      description: "If it runs on code, I build it.\nFrom first idea to launch.",
       viewWork: "View My Work",
       connect: "Let's Connect",
       stats: [
@@ -167,7 +167,7 @@ export const content = {
     hero: {
       name: "حامد کاظمی",
       typing: ["توسعه‌دهنده فول‌استک", "توسعه‌دهنده موبایل", "توسعه‌دهنده بازی", "سازنده"],
-      description: "هر چیزی که با کد کار کند را می‌سازم؛ اپلیکیشن موبایل، وب‌سایت، بازی، هوش مصنوعی و سخت‌افزار، از ایده تا انتشار.",
+      description: "هر چیزی که با کد کار کند را می‌سازم.\nاز ایده تا انتشار.",
       viewWork: "مشاهده پروژه ها",
       connect: "تماس با من",
       stats: [

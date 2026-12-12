@@ -241,6 +241,7 @@ a {
   font-weight: 300;
   color: var(--text);
   z-index: 1;
+  white-space: pre-line;
 }
 
 .hero-buttons {
