@@ -1,6 +1,6 @@
-import { CodeIcon, PenToolIcon, LayoutIcon, RocketIcon } from "../icons.jsx";
+import { CodeIcon, PenToolIcon, LayoutIcon, RocketIcon, GamepadIcon, ChipIcon, SparkIcon } from "../icons.jsx";
 
-const ICONS = { code: CodeIcon, pen: PenToolIcon, layout: LayoutIcon, rocket: RocketIcon };
+const ICONS = { code: CodeIcon, pen: PenToolIcon, layout: LayoutIcon, rocket: RocketIcon, game: GamepadIcon, chip: ChipIcon, spark: SparkIcon };
 
 export default function About({ t }) {
   return (

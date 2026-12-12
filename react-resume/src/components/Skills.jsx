@@ -1,6 +1,6 @@
-import { MobileIcon, ServerIcon, WrenchIcon } from "../icons.jsx";
+import { MobileIcon, ServerIcon, WrenchIcon, GlobeIcon, GamepadIcon, ChipIcon } from "../icons.jsx";
 
-const ICONS = { mobile: MobileIcon, server: ServerIcon, wrench: WrenchIcon };
+const ICONS = { mobile: MobileIcon, server: ServerIcon, wrench: WrenchIcon, web: GlobeIcon, game: GamepadIcon, chip: ChipIcon };
 
 export default function Skills({ t }) {
   return (

@@ -531,7 +531,7 @@ a {
 .project-logo {
   width: 66px;
   height: 66px;
-  border-radius: 17px;
+  border-radius: 21px;
   object-fit: cover;
   background: #fff;
 }
