@@ -157,6 +157,7 @@ export const content = {
       email: "Email Me",
       github: "GitHub",
       linkedin: "LinkedIn",
+      telegram: "Telegram Channel",
     },
     footer: "© 2026 Hamed Kazemi. Built with React and Material Design.",
   },
@@ -317,6 +318,7 @@ export const content = {
       email: "ایمیل بزنید",
       github: "GitHub",
       linkedin: "LinkedIn",
+      telegram: "کانال تلگرام",
     },
     footer: "© ۲۰۲۶ حامد کاظمی. ساخته شده با React و Material Design.",
   },
@@ -327,6 +329,7 @@ export const socials = {
   github: "https://github.com/hamed75kazemii",
   linkedin: "https://www.linkedin.com/in/hamed--kazemi",
   instagram: "https://instagram.com/ilhan_kzy",
+  telegram: "https://t.me/hamed75kazemii",
 };
 
 export const projects = [

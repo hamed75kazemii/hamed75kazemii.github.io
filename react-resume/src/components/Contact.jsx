@@ -1,5 +1,5 @@
 import { socials } from "../data/content.js";
-import { MailIcon, GithubIcon, LinkedinIcon } from "../icons.jsx";
+import { MailIcon, GithubIcon, LinkedinIcon, TelegramIcon } from "../icons.jsx";
 
 export default function Contact({ t }) {
   return (
@@ -15,6 +15,9 @@ export default function Contact({ t }) {
         </a>
         <a className="btn btn-outlined contact-btn" href={socials.linkedin} target="_blank" rel="noreferrer">
           <LinkedinIcon size={20} /> <span>{t.contact.linkedin}</span>
+        </a>
+        <a className="btn btn-outlined contact-btn" href={socials.telegram} target="_blank" rel="noreferrer">
+          <TelegramIcon size={20} /> <span>{t.contact.telegram}</span>
         </a>
       </div>
     </section>

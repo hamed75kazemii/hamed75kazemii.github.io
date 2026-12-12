@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { socials } from "../data/content.js";
-import { MailIcon, GithubIcon, LinkedinIcon, InstagramIcon } from "../icons.jsx";
+import { MailIcon, GithubIcon, LinkedinIcon, InstagramIcon, TelegramIcon } from "../icons.jsx";
 
 const TYPE_COLORS = ["var(--type-1)", "var(--type-2)", "var(--type-3)", "var(--type-4)"];
 
@@ -67,6 +67,9 @@ export default function Hero({ t }) {
         </a>
         <a className="social-btn" href={socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
           <LinkedinIcon size={26} />
+        </a>
+        <a className="social-btn" href={socials.telegram} target="_blank" rel="noreferrer" aria-label="Telegram channel">
+          <TelegramIcon size={26} />
         </a>
         <a className="social-btn" href={socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">
           <InstagramIcon size={26} />
