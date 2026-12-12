@@ -340,8 +340,8 @@ export const projects = [
       fa: "بازی شهرسازی چندنفره با حال‌وهوای مافیایی: محله‌ی خودت را بساز، با دوستانت معامله کن و به شهرهای رقیب حمله کن.",
     },
     role: {
-      en: "Game Developer - Godot client with traffic, weather and day/night systems, a Node.js realtime game server, and MetaHuman characters in Unreal Engine 5",
-      fa: "توسعه‌دهنده بازی - کلاینت Godot با ترافیک، آب‌وهوا و چرخه شب‌وروز، سرور بلادرنگ Node.js و کاراکترهای MetaHuman در Unreal Engine 5",
+      en: "Game Developer - Unreal Engine 5 client with MetaHuman characters, Blender-built city and vehicles, and a Node.js realtime game server",
+      fa: "توسعه‌دهنده بازی - کلاینت Unreal Engine 5 با کاراکترهای MetaHuman، شهر و ماشین‌های ساخته‌شده در Blender و سرور بلادرنگ Node.js",
     },
     status: "dev",
     link: "",
