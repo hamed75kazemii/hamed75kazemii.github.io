@@ -400,6 +400,28 @@ export const projects = [
     isPrivate: true,
   },
   {
+    id: "fitclub",
+    title: "Fit Club",
+    image: "images/fitclub.png",
+    date: { en: "2026", fa: "۱۴۰۵" },
+    description: {
+      en: "Gym management and accounting panel: member sign-up and check-in, memberships by days or sessions, member profiles, income and debt reports, with manager, receptionist, coach and athlete roles.",
+      fa: "پنل مدیریت و حسابداری باشگاه بدنسازی: ثبت‌نام و ثبت ورود ورزشکاران، شهریهٔ روزی یا جلسه‌ای، پروفایل ورزشکار، گزارش دخل و بدهی، با نقش‌های مدیر، منشی، مربی و شاگرد.",
+    },
+    role: {
+      en: "Full-Stack Developer - React + TypeScript panel, Node.js / Express API on PostgreSQL with a separate database per gym, role-based access and an operator panel",
+      fa: "توسعه‌دهنده فول‌استک - پنل React و TypeScript، بک‌اند Node.js / Express روی PostgreSQL با دیتابیس جدا برای هر باشگاه، دسترسی بر اساس نقش و پنل مدیر کل",
+    },
+    status: "dev",
+    link: "",
+    videoUrl: "",
+    website: "",
+    appStore: "",
+    googlePlay: "",
+    github: "",
+    isPrivate: true,
+  },
+  {
     id: "belavo",
     title: "Belavo",
     image: "images/belavo.png",
