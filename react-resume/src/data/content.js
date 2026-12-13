@@ -422,13 +422,13 @@ export const projects = [
     isPrivate: true,
   },
   {
-    id: "frfr",
-    title: "FrFr",
-    image: "images/frfr.png",
+    id: "strazle",
+    title: "Strazle",
+    image: "images/strazle.png",
     date: { en: "2026", fa: "۱۴۰۵" },
     description: {
-      en: "Gen Z social app where friends tag each other with vibes, so you know the vibe before you connect.",
-      fa: "شبکه اجتماعی نسل Z که دوستان به هم «وایب» می‌دهند تا قبل از ارتباط، حال‌وهوای هر کس را بشناسی.",
+      en: "Social network for friends: they tag each other with vibes, and share photos, posts, Blink stories and private communities.",
+      fa: "شبکهٔ اجتماعی دوستان: به هم «وایب» می‌دهند و عکس، پست، استوری Blink و کامیونیتی خصوصی به اشتراک می‌گذارند.",
     },
     role: {
       en: "Full-Stack Developer - Native iOS app in SwiftUI, web app, and a TypeScript / Node.js backend on MongoDB",
